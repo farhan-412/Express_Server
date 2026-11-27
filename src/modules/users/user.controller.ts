@@ -20,9 +20,9 @@ const createUser = async (req: Request, res: Response) => {
 }
 
 const allUsers = async (req: Request, res: Response) => {
-    console.log(req.body)
+    console.log(req.user)
 
-     try {
+    try {
         const result = await userService.allUserFromDB()
         res.status(200).json({
             success: true,
